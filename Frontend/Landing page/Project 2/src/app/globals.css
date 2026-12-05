@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f7f7f7;
+  color: #111111;
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #d8ff69;
+  color: #111111;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.media-grain {
+  background-image: radial-gradient(rgba(17, 17, 17, 0.13) 0.65px, transparent 0.65px);
+  background-size: 5px 5px;
+}
+
+.project-rose {
+  background: radial-gradient(ellipse at 68% 28%, #fac9b8 0, transparent 34%), linear-gradient(140deg, #edb3a5, #bc766d 58%, #723f45);
+}
+
+.project-blue {
+  background: radial-gradient(ellipse at 30% 26%, #d7e7ee 0, transparent 32%), linear-gradient(140deg, #aec8d2, #668c99 58%, #34505e);
+}
+
+.project-yellow {
+  background: radial-gradient(ellipse at 66% 26%, #fff1a7 0, transparent 30%), linear-gradient(140deg, #f8de72, #dcaa50 58%, #92733d);
+}
+
+.project-green {
+  background: radial-gradient(ellipse at 34% 30%, #d1e2b9 0, transparent 32%), linear-gradient(140deg, #b5c795, #748d68 58%, #394a3d);
+}
+
+.portrait-peach {
+  background: radial-gradient(ellipse at 50% 34%, #f6d1bc 0 15%, transparent 15.5%), radial-gradient(ellipse at 50% 88%, #9a5c4e 0 32%, transparent 32.5%), linear-gradient(145deg, #f1cbb8, #df9d87);
+}
+
+.portrait-blue {
+  background: radial-gradient(ellipse at 50% 34%, #e8c3a9 0 15%, transparent 15.5%), radial-gradient(ellipse at 50% 88%, #354c5a 0 32%, transparent 32.5%), linear-gradient(145deg, #c8d8dd, #7d9ba4);
+}
+
+.portrait-green {
+  background: radial-gradient(ellipse at 50% 34%, #8e5e47 0 15%, transparent 15.5%), radial-gradient(ellipse at 50% 88%, #d6aa54 0 32%, transparent 32.5%), linear-gradient(145deg, #d6e0c3, #a5b88b);
+}
+
+.portrait-lavender {
+  background: radial-gradient(ellipse at 50% 34%, #edc6a9 0 15%, transparent 15.5%), radial-gradient(ellipse at 50% 88%, #56677f 0 32%, transparent 32.5%), linear-gradient(145deg, #ddd5e9, #a99ab9);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
